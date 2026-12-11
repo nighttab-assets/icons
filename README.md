@@ -12,16 +12,16 @@ A collection of custom-designed cybersecurity, hacking, AI, and developer icons 
 | TryHackMe | TryHackMe | `tryhackme.png` |
 | PwnX | PwnX | `pwnx.png` |
 | OffSec | OffSec | `offsec.png` |
-| PentesterLab | PentesterLab | `pentesterlab.png` |
-| Burp Suite | Burp Suite | `burpsuite.png` |
-| Root-Me | Root-Me | `rootme.png` |
-| Pwn College | Pwn College | `pwncollege.png` |
-| PicoCTF | PicoCTF | `picoctf.png` |
+| PentesterLab | PentesterLab | `pentester-lab.png` |
+| Burp Suite | Burp Suite | `burp-suite.png` |
+| Root-Me | Root-Me | `root-me.png` |
+| Pwn College | Pwn College | `pwn-college.png` |
+| CyLab | CyLab | `cylab.png` |
 | OverTheWire | OverTheWire | `overthewire.png` |
-| RevShell | RevShell | `revshell.png` |
+| RevShell | RevShell | `rev-shell.png` |
 | GTFOBins | GTFOBins | `gtfobins.png` |
-| CyberChef | CyberChef | `cyberchef.png` |
-| CrackStation | CrackStation | `crackstation.png` |
+| CyberChef | CyberChef | `cyber-chef.png` |
+| CrackStation | CrackStation | `crack-station.png` |
 | LOLBAS | LOLBAS | `lolbas.png` |
 
 ### AI Platforms
@@ -38,7 +38,7 @@ A collection of custom-designed cybersecurity, hacking, AI, and developer icons 
 | Kryven | Kryven | `kryven.png` |
 | Venice | Venice | `venice.png` |
 | Perplexity | Perplexity | `perplexity.png` |
-| Deephat | Deephat | `deephat.png` |
+| Deephat | Deephat | `deep-hat.png` |
 | HackerAI | HackerAI | `hackerai.png` |
 | Groq | Groq | `groq.png` |
 
@@ -49,4 +49,6 @@ A collection of custom-designed cybersecurity, hacking, AI, and developer icons 
 | Emailnator | Emailnator | `emailnator.png` |
 | SMSnator | SMSnator | `smsnator.png` |
 | YouTube | YouTube | `youtube.png` |
-| CodeBeautify | CodeBeautify | `codebeautify.png` |
+| CodeBeautify | CodeBeautify | `code-beautify.png` |
+| About AgentOS | About AgentOS | `about-agentos.png` |
+| AgentOS | AgentOS | `agentos.png` |
